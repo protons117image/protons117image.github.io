@@ -1,434 +1,483 @@
 <!DOCTYPE html>
-
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Politique de Confidentialité - Write Text Share</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-<style>
-body{
-    margin:0;
-    font-family:'Poppins', sans-serif;
-    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
-    color:#fff;
-}
-
-.container{
-    max-width:1000px;
-    margin:auto;
-    padding:30px 20px;
-}
-
-.card{
-    background:rgba(255,255,255,0.08);
-    backdrop-filter:blur(15px);
-    padding:30px;
-    border-radius:20px;
-    margin-bottom:25px;
-    box-shadow:0 8px 25px rgba(0,0,0,0.3);
-}
-
-h1{
-    text-align:center;
-    font-weight:700;
-}
-
-h2{
-    color:#4fc3f7;
-    margin-top:20px;
-}
-
-h3{
-    color:#81d4fa;
-}
-
-ul{
-    padding-left:20px;
-}
-
-a{
-    color:#81d4fa;
-}
-
-.badge{
-    display:inline-block;
-    padding:6px 14px;
-    background:#4fc3f7;
-    color:#000;
-    border-radius:30px;
-    font-size:13px;
-    font-weight:600;
-    margin-top:10px;
-}
-
-.footer{
-    text-align:center;
-    margin-top:40px;
-    font-size:14px;
-    opacity:0.8;
-}
-
-@media(max-width:600px){
-    .card{
-        padding:20px;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Politique de confidentialité de Write Text Share.">
+  <title>Politique de confidentialité — Write Text Share</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1220;
+      --surface: rgba(20, 31, 50, .82);
+      --surface-2: #17243a;
+      --text: #edf4ff;
+      --muted: #a9b8ce;
+      --accent: #68d5c5;
+      --accent-2: #7da9ff;
+      --line: rgba(180, 204, 235, .13);
+      --shadow: 0 22px 65px rgba(0, 0, 0, .24);
     }
-}
-</style>
 
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 12% 0%, rgba(68, 130, 190, .22), transparent 34rem),
+        radial-gradient(ellipse at 90% 18%, rgba(58, 184, 161, .14), transparent 30rem),
+        var(--bg);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.75;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .page-shell {
+      width: min(100% - 36px, 980px);
+      margin: 0 auto;
+      padding: 48px 0 28px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(28px, 6vw, 58px);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: linear-gradient(135deg, rgba(30, 53, 78, .94), rgba(19, 37, 57, .88));
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      right: -75px;
+      top: -95px;
+      border-radius: 50%;
+      background: rgba(104, 213, 197, .12);
+      filter: blur(2px);
+      pointer-events: none;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: .04em;
+      font-size: .82rem;
+      text-transform: uppercase;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 11px;
+      color: #0b1826;
+      background: linear-gradient(135deg, var(--accent), #9be8d8);
+      font-family: "Manrope", sans-serif;
+      font-weight: 800;
+    }
+
+    h1, h2, h3 { font-family: "Manrope", sans-serif; line-height: 1.25; }
+    h1 {
+      position: relative;
+      z-index: 1;
+      max-width: 720px;
+      margin: 24px 0 12px;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      letter-spacing: -.045em;
+    }
+
+    .hero-intro {
+      position: relative;
+      z-index: 1;
+      max-width: 680px;
+      margin: 0;
+      color: #c4d2e5;
+      font-size: 1.04rem;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 25px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 13px;
+      border: 1px solid rgba(104, 213, 197, .25);
+      border-radius: 999px;
+      color: #c9fff4;
+      background: rgba(104, 213, 197, .09);
+      font-size: .84rem;
+      font-weight: 600;
+    }
+
+    .content {
+      display: grid;
+      gap: 16px;
+    }
+
+    .card {
+      padding: clamp(22px, 4vw, 32px);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--surface);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, .13);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 15px;
+    }
+
+    .number {
+      flex: 0 0 36px;
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      color: #091a25;
+      background: linear-gradient(135deg, var(--accent), #a4e9dc);
+      font-family: "Manrope", sans-serif;
+      font-size: .9rem;
+      font-weight: 800;
+    }
+
+    h2 {
+      margin: 3px 0 0;
+      font-size: clamp(1.12rem, 2.6vw, 1.42rem);
+      letter-spacing: -.02em;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      color: #c4d8ff;
+      font-size: 1rem;
+    }
+
+    p { margin: 10px 0; color: #d3deed; }
+    ul { margin: 12px 0; padding-left: 22px; color: #d3deed; }
+    li { margin: 7px 0; padding-left: 3px; }
+    strong { color: #f5f8ff; }
+
+    .notice {
+      margin-top: 16px;
+      padding: 15px 17px;
+      border-left: 3px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      color: #d6e8ed;
+      background: rgba(104, 213, 197, .075);
+    }
+
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 8px;
+      padding: 11px 16px;
+      border: 1px solid rgba(104, 213, 197, .25);
+      border-radius: 12px;
+      background: rgba(104, 213, 197, .08);
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      padding: 30px 12px 10px;
+      color: var(--muted);
+      text-align: center;
+      font-size: .88rem;
+    }
+
+    footer p { color: var(--muted); margin: 4px 0; }
+
+    @media (max-width: 600px) {
+      .page-shell { width: min(100% - 22px, 980px); padding-top: 12px; }
+      .hero { border-radius: 21px; }
+      .card { border-radius: 18px; }
+      .section-heading { gap: 11px; }
+      .number { flex-basis: 32px; width: 32px; height: 32px; border-radius: 10px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style>
 </head>
-
 <body>
+  <main class="page-shell">
+    <header class="hero">
+      <div class="brand">
+        <span class="brand-mark">W</span>
+        <span>Write Text Share</span>
+      </div>
+      <h1>Politique de confidentialité</h1>
+      <p class="hero-intro">
+        Cette page explique comment Write Text Share traite les informations lorsque vous utilisez
+        ses outils de rédaction, de gestion de fichiers et de partage.
+      </p>
+      <div class="hero-meta">
+        <span class="pill">Confidentialité et transparence</span>
+        <span class="pill">Mise à jour : 11 novembre 2026</span>
+      </div>
+    </header>
 
-<div class="container">
+    <div class="content">
+      <section class="card">
+        <div class="section-heading">
+          <span class="number">01</span>
+          <h2>Introduction</h2>
+        </div>
+        <p>Bienvenue sur <strong>Write Text Share</strong>.</p>
+        <p>
+          Write Text Share est une application qui permet de rédiger, créer, modifier, enregistrer
+          et partager des textes et des documents. Elle permet également d'ouvrir et de lire des
+          fichiers PDF, ainsi que de créer des documents auxquels l'utilisateur peut attribuer
+          l'extension de fichier de son choix.
+        </p>
+        <p>
+          L'application aide les utilisateurs à conserver leurs notes, idées, messages et documents
+          au même endroit. Cette politique présente les informations traitées par l'application et
+          explique comment les contenus sont utilisés.
+        </p>
+      </section>
 
-<div class="card">
+      <section class="card">
+        <div class="section-heading">
+          <span class="number">02</span>
+          <h2>Données collectées</h2>
+        </div>
+        <p>
+          <strong>Write Text Share ne collecte directement aucune donnée personnelle ou technique
+          auprès de ses utilisateurs.</strong>
+        </p>
+        <p>
+          L'application ne dispose pas d'un système qui transmet automatiquement à ses propres
+          serveurs les textes, notes ou documents de l'utilisateur.
+        </p>
+        <p>
+          Les informations saisies ou les fichiers utilisés dans l'application servent à fournir
+          les fonctionnalités choisies par l'utilisateur.
+        </p>
+      </section>
 
-<h1>Politique de Confidentialité</h1>
+      <section class="card">
+        <div class="section-heading">
+          <span class="number">03</span>
+          <h2>Stockage local des textes et documents</h2>
+        </div>
+        <p>
+          Les textes, notes, documents créés et certaines préférences peuvent être enregistrés
+          directement sur l'appareil de l'utilisateur.
+        </p>
+        <p>
+          Les fichiers PDF ouverts dans l'application et les documents créés ou importés sont
+          utilisés pour les fonctionnalités de lecture et de gestion de documents.
+        </p>
+        <div class="notice">
+          Les contenus stockés localement restent sous le contrôle de l'utilisateur, qui peut
+          les gérer depuis les fonctionnalités disponibles dans l'application et sur son appareil.
+        </div>
+      </section>
 
-<p><strong>Application :</strong> Write Text Share</p>
+      <section class="card">
+        <div class="section-heading">
+          <span class="number">04</span>
+          <h2>Utilisation d'Internet et sauvegarde</h2>
+        </div>
+        <p>
+          Certaines fonctionnalités facultatives peuvent nécessiter une connexion Internet.
+          Cette connexion peut notamment être utilisée pour accéder aux fonctions de sauvegarde
+          et de restauration des données avec Google Drive.
+        </p>
+        <p>
+          Lorsque l'utilisateur choisit volontairement d'utiliser une sauvegarde ou une
+          restauration Google Drive, les données nécessaires à cette opération peuvent être
+          transférées vers son espace Google Drive, selon les autorisations accordées et les
+          choix effectués par l'utilisateur.
+        </p>
+        <p>
+          Les conditions et les pratiques de confidentialité de Google s'appliquent également
+          aux services Google utilisés par l'utilisateur.
+        </p>
+        <p>
+          <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener noreferrer">
+            Consulter la politique de confidentialité de Google
+          </a>
+        </p>
+      </section>
 
-<p><strong>Dernière mise à jour :</strong> 30 août 2026</p>
+      <section class="card">
+        <div class="section-heading">
+          <span class="number">05</span>
+          <h2>Absence de publicité</h2>
+        </div>
+        <p>
+          <strong>Write Text Share ne contient pas de publicité.</strong>
+          L'application n'intègre pas actuellement de système publicitaire destiné à afficher
+          des annonces dans son interface.
+        </p>
+      </section>
 
-<span class="badge">Votre confidentialité est importante</span>
+      <section class="card">
+        <div class="section-heading">
+          <span class="number">06</span>
+          <h2>Partage de contenu</h2>
+        </div>
+        <p>
+          Lorsque vous utilisez volontairement une fonction de partage, le texte ou le document
+          sélectionné peut être transmis à l'application ou au service que vous choisissez.
+        </p>
+        <p>
+          Le traitement effectué ensuite dépend de l'application ou du service destinataire.
+          Write Text Share ne contrôle pas les pratiques de confidentialité des services tiers
+          auxquels vous choisissez d'envoyer un contenu.
+        </p>
+      </section>
 
-</div>
+      <section class="card">
+        <div class="section-heading">
+          <span class="number">07</span>
+          <h2>Sécurité des données</h2>
+        </div>
+        <p>
+          Write Text Share ne collecte pas de données personnelles sur ses propres serveurs.
+          Les informations enregistrées localement sont conservées sur l'appareil, sous réserve
+          des sauvegardes, partages ou transferts que l'utilisateur décide d'effectuer.
+        </p>
+        <p>
+          Nous recommandons de protéger votre appareil avec les mécanismes de sécurité proposés
+          par Android, tels qu'un code, un schéma, un mot de passe ou une authentification
+          biométrique.
+        </p>
+      </section>
 
-<div class="card">
+      <section class="card">
+        <div class="section-heading">
+          <span class="number">08</span>
+          <h2>Conservation et suppression des données</h2>
+        </div>
+        <h3>Données enregistrées localement</h3>
+        <p>
+          Les textes, documents et préférences enregistrés localement sont conservés sur votre
+          appareil jusqu'à leur suppression par l'utilisateur ou jusqu'à la suppression des
+          données de l'application.
+        </p>
+        <h3>Suppression individuelle</h3>
+        <p>
+          Vous pouvez supprimer les textes ou les contenus concernés à l'aide des fonctions de
+          suppression disponibles dans l'application.
+        </p>
 
-<h2>1. Introduction</h2>
-
+        <h3>Suppression de toutes les données</h3>
 <p>
-Bienvenue sur <strong>Write Text Share</strong>.
+    La suppression globale entraîne la suppression définitive et irréversible de toutes les données de l'application Write Text Share enregistrées sur votre appareil.
+    Une fois cette opération confirmée, aucune récupération des données supprimées ne sera possible.
 </p>
 
-<p>
-Write Text Share est une application simple, moderne et pratique permettant d’ouvrir et de lire des fichiers PDF, d’écrire et de modifier des textes, de les enregistrer, de les partager facilement et vous permettre de charger de nouveaux contenus fichier.
-</p>
-
-<p>
-L’application est conçue pour permettre aux utilisateurs d’organiser leurs idées, notes, messages et documents au même endroit et de gérer leurs textes au quotidien.
-</p>
-
-<p>
-Nous accordons une grande importance à la confidentialité de nos utilisateurs. Cette politique explique clairement les données traitées par l’application ainsi que le rôle des services tiers utilisés par Write Text Share.
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>2. Données collectées par Write Text Share</h2>
-
-<p>
-<strong>Write Text Share ne collecte aucune donnée personnelle ou technique auprès de ses utilisateurs.</strong>
-</p>
-
-<p>
-L’application ne dispose pas d’un système permettant de collecter, d’enregistrer ou d’envoyer automatiquement vers nos serveurs des informations personnelles ou techniques concernant les utilisateurs.
-</p>
-
-<ul>
-
-<p>
-Les textes, notes et documents que vous utilisez avec l’application sont destinés à être utilisés par vous dans le cadre des fonctionnalités proposées par Write Text Share.
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>3. Données stockées localement</h2>
-
-<p>
-Certaines informations nécessaires au fonctionnement de Write Text Share peuvent être enregistrées directement sur votre appareil.
-</p>
-
-<p>
-Cela peut notamment inclure vos textes, préférences ou autres informations nécessaires au fonctionnement des fonctionnalités locales de l’application.
-</p>
-
-<p>
-Ces informations sont stockées localement sur votre appareil.
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>4. Utilisation d’Internet</h2>
-
-<p>
-Certaines fonctionnalités de Write Text Share peuvent nécessiter une connexion Internet.
-</p>
-
-<p>
-La connexion Internet peut notamment être utilisée pour :
-</p>
-
-<ul>
-
-<li>Accéder à certaines fonctionnalités nécessitant une connexion réseau comme sauvegarde et Restauration des données de vos Backup Drive Google.</li>
-
-<li>Charger les services publicitaires de Google AdMob</li>
-
-</ul>
-
-</div>
-
-<div class="card">
-
-<h2>5. Publicités et Google AdMob</h2>
-
-<p>
-Write Text Share utilise <strong>Google AdMob</strong>, un service publicitaire fourni par Google, afin de contribuer au financement et au maintien de l’application.
-</p>
-
-<p>
-Bien que <strong>Write Text Share ne collecte aucune donnée personnelle ou technique par elle-même</strong>, le fonctionnement du service Google AdMob peut entraîner le traitement automatique de certaines informations par Google.
-</p>
-
-<p>
-Ces informations sont traitées directement par Google et non par Write Text Share.
-</p>
-
-<h3>Données pouvant être traitées par Google AdMob</h3>
-
-<p>
-Selon les paramètres de l’appareil, les autorisations disponibles, la région de l’utilisateur, les choix de consentement et les fonctionnalités publicitaires utilisées, Google AdMob peut notamment traiter certaines catégories d’informations telles que :
-</p>
-
-<ul>
-
-<li><strong>Identifiant publicitaire :</strong> identifiant publicitaire Android pouvant être utilisé dans le cadre des services publicitaires.</li>
-
-<li><strong>Informations relatives à l’appareil :</strong> certaines informations techniques nécessaires au fonctionnement du service publicitaire, telles que le type ou le modèle de l’appareil, le système d’exploitation et sa version.</li>
-
-<li><strong>Informations réseau :</strong> certaines informations techniques liées à la connexion, pouvant notamment inclure l’adresse IP.</li>
-
-<li><strong>Données relatives aux annonces :</strong> informations concernant l’affichage, l’interaction ou les performances des annonces.</li>
-
-<li><strong>Informations approximatives de localisation :</strong> certaines informations pouvant être déduites ou utilisées pour fournir des services publicitaires, selon les paramètres applicables.</li>
-
-<li><strong>Informations relatives à l’utilisation du service :</strong> certaines données techniques ou statistiques nécessaires au fonctionnement, à la sécurité et à la mesure des services publicitaires.</li>
-
-</ul>
-
-<p>
-La liste et la nature exacte des données pouvant être traitées peuvent varier selon la configuration du service, le système d’exploitation, les paramètres de l’utilisateur, sa région et les technologies utilisées par Google.
-</p>
-
-
-</div>
-
-<div class="card">
-
-<h2>6. Consentement relatif aux publicités</h2>
-
-<p>
-Lorsque cela est requis par la réglementation applicable, Write Text Share utilise un mécanisme de consentement permettant aux utilisateurs de gérer leurs préférences concernant les services publicitaires.
-</p>
-
-<p>
-Selon votre région, vous pouvez être invité à accepter ou à refuser certaines utilisations de données liées à la personnalisation des publicités.
-</p>
-
-<p>
-Les choix disponibles peuvent dépendre de votre région et des exigences réglementaires applicables.
-</p>
-
-<p>
-Lorsque cette fonctionnalité est disponible, vous pouvez également modifier vos préférences de confidentialité ultérieurement depuis les paramètres prévus dans l’application.
-</p>
-
-<p>
-Pour les utilisateurs concernés par la réglementation européenne, le mécanisme de consentement peut notamment prendre en compte les exigences du RGPD et les standards de consentement applicables aux services publicitaires de Google.
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>7. Services tiers</h2>
-
-<p>
-Write Text Share peut utiliser certains services tiers nécessaires à certaines fonctionnalités de l’application.
-</p>
-
-<p>
-Le principal service tiers utilisé pour la publicité est :
-</p>
-
-<ul>
-
-<li>
-<strong>Google AdMob</strong> — service publicitaire fourni par Google.
-</li>
-
-</ul>
-
-<p>
-Les services tiers sont susceptibles de traiter certaines informations conformément à leurs propres politiques de confidentialité.
-</p>
-
-<p>
-Pour connaître les pratiques de Google concernant les données publicitaires, nous vous recommandons de consulter les ressources officielles de Google.
-</p>
-
-<p>
-<a href="https://policies.google.com/technologies/ads?hl=fr"
-target="_blank"
-rel="noopener noreferrer">
-Technologies publicitaires de Google
-</a>
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>8. Sécurité des données</h2>
-
-<p>
-Write Text Share ne collecte pas de données personnelles sur ses propres serveurs.
-</p>
-
-<p>
-Les informations enregistrées localement dans l’application restent sur votre appareil, sous réserve des mécanismes de sauvegarde, de partage ou de synchronisation éventuellement proposés par le système Android ou par d’autres applications que vous choisissez d’utiliser.
-</p>
-
-<p>
-Nous recommandons également de protéger votre appareil à l’aide des mécanismes de sécurité proposés par Android, tels qu’un code, un schéma, un mot de passe ou une authentification biométrique.
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>9. Conservation et suppression des données</h2>
-
-<h3>Données locales</h3>
-
-<p>
-Les textes, documents et préférences enregistrés localement sont conservés sur votre appareil jusqu’à leur suppression par l’utilisateur ou jusqu’à la suppression des données de l’application.
-</p>
-
-<h3>Suppression individuelle</h3>
-
-<p>
-Vous pouvez supprimer les textes ou contenus enregistrés lorsque vous voulez via le bouton de suppression.
-</p>
-
-<h3>Suppression de toutes les données</h3>
-
-<p>
-L’application propose une fonctionnalité permettant de supprimer les données locales enregistrées par Write Text Share.
-</p>
-
-<p>
-Cette action est définitive et irréversible.
-</p>
-
-<h3>Désinstallation</h3>
-
-<p>
-La désinstallation de Write Text Share supprime toutes les données locales associées à l’application conformément au fonctionnement du système Android.
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>10. Partage de contenu</h2>
-
-<p>
-Lorsque vous utilisez volontairement la fonction de partage, le contenu sélectionné peut être transmis à l’application ou au service que vous avez choisi.
-</p>
-
-<p>
-Write Text Share ne contrôle pas la manière dont les applications tierces utilisent les informations que vous choisissez de leur transmettre.
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>11. Responsabilité de l’utilisateur</h2>
-
-<p>
-Vous êtes responsable des contenus que vous créez, importez, enregistrez ou partagez avec Write Text Share.
-</p>
-
-<p>
-Nous vous recommandons de ne pas enregistrer dans l’application des informations extrêmement sensibles si vous ne souhaitez pas les conserver sur votre appareil.
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>12. Confidentialité des enfants</h2>
-
-<p>
-Write Text Share ne cherche pas à collecter intentionnellement des informations personnelles auprès des enfants.
-</p>
-
-<p>
-Puisque Write Text Share ne collecte pas directement de données personnelles auprès de ses utilisateurs, aucune collecte volontaire de données personnelles d’enfants n’est effectuée par l’application.
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>13. Modifications de cette politique</h2>
-
-<p>
-Cette politique de confidentialité peut être mise à jour si l’application évolue, si de nouvelles fonctionnalités sont ajoutées, si de nouveaux services tiers sont intégrés ou si les exigences légales applicables changent.
-</p>
-
-<p>
-La date de dernière mise à jour indiquée en haut de cette page permet d’identifier la version la plus récente de cette politique.
-</p>
-
-<p>
-Nous vous recommandons de consulter régulièrement cette page afin de prendre connaissance des éventuelles modifications.
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>14. Contact</h2>
-
-<p>
-Pour toute question concernant cette politique de confidentialité, Write Text Share ou le traitement des données, vous pouvez nous contacter à l’adresse suivante :
-</p>
-
-<p>
-<strong>Email :</strong>
-<a href="mailto:eliscarleoded174@gmail.com">
-eliscarleoded174@gmail.com
-</a>
-</p>
-
-</div>
-
-<div class="footer">
-
-<p>
-© 2026 Write Text Share — Tous droits réservés.
-</p>
-
-<p>
-Cette politique de confidentialité s’applique à l’application Write Text Share.
-</p>
-
-</div>
-
-</div>
-
+        <h3>Désinstallation</h3>
+        <p>
+          La désinstallation de Write Text Share supprime les données locales associées à
+          l'application conformément au fonctionnement d'Android. Les copies déjà exportées,
+          partagées ou sauvegardées dans un autre service peuvent nécessiter une suppression
+          séparée depuis ce service.
+        </p>
+      </section>
+
+      <section class="card">
+        <div class="section-heading">
+          <span class="number">09</span>
+          <h2>Responsabilité de l'utilisateur</h2>
+        </div>
+        <p>
+          Vous êtes responsable des textes et documents que vous créez, importez, nommez,
+          enregistrez ou partagez avec Write Text Share.
+        </p>
+        <p>
+          Veillez à choisir des extensions de fichiers adaptées à l'usage prévu et à vérifier
+          la compatibilité du fichier avec les applications qui seront utilisées pour l'ouvrir.
+          Le fait de choisir une extension ne garantit pas que tous les logiciels pourront
+          interpréter le contenu du document.
+        </p>
+        <p>
+          Évitez de conserver sur un appareil non sécurisé des informations confidentielles
+          que vous ne souhaitez pas exposer.
+        </p>
+      </section>
+
+      <section class="card">
+        <div class="section-heading">
+          <span class="number">10</span>
+          <h2>Confidentialité des enfants</h2>
+        </div>
+        <p>
+          Write Text Share ne cherche pas à collecter intentionnellement des informations
+          personnelles auprès des enfants. L'application ne met pas en place de collecte directe
+          de données personnelles sur ses propres serveurs.
+        </p>
+      </section>
+
+      <section class="card">
+        <div class="section-heading">
+          <span class="number">11</span>
+          <h2>Modifications de cette politique</h2>
+        </div>
+        <p>
+          Cette politique peut être mise à jour lorsque l'application évolue, lorsque de nouvelles
+          fonctionnalités sont ajoutées ou lorsque les exigences légales applicables changent.
+        </p>
+        <p>
+          La date de mise à jour affichée en haut de cette page indique la version de la politique
+          actuellement publiée. Nous vous invitons à consulter cette page périodiquement.
+        </p>
+      </section>
+
+      <section class="card">
+        <div class="section-heading">
+          <span class="number">12</span>
+          <h2>Contact</h2>
+        </div>
+        <p>
+          Pour toute question concernant cette politique de confidentialité ou Write Text Share,
+          vous pouvez nous contacter par courrier électronique :
+        </p>
+        <a class="contact-link" href="mailto:eliscarleoded174@gmail.com">
+          ✉ eliscarleoded174@gmail.com
+        </a>
+      </section>
+    </div>
+
+    <footer>
+      <p>© 2026 Write Text Share — Tous droits réservés.</p>
+      <p>Politique de confidentialité de l'application Write Text Share.</p>
+    </footer>
+  </main>
 </body>
 </html>
